@@ -12,4 +12,5 @@ test("First Playwright test", async ({ browser }) => {
   const context = await browser.newContext();
   const page = await context.newPage();
   await page.goto("https://rahulshettyacademy.com/loginpagePractise/");
+  await page.locator("#username").fill("ABC");
 });
