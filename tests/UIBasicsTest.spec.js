@@ -1,6 +1,6 @@
 const { test } = require("@playwright/test");
 
-test("First Playwright test", async ({ browser }) => {
+test("Browser Context Playwright test", async ({ browser }) => {
   //step1 - open browser
   //step2 - enter u/p
   //step3 - click
@@ -12,5 +12,8 @@ test("First Playwright test", async ({ browser }) => {
   const context = await browser.newContext();
   const page = await context.newPage();
   await page.goto("https://rahulshettyacademy.com/loginpagePractise/");
-  await page.locator("#username").fill("Whatever");
+});
+
+test("Page Playwright test", async ({ page }) => {
+  await page.goto("http:/google.com");
 });
